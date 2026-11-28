@@ -1,0 +1,7 @@
+"Station": "Северная станция"
+"Sampling":
+  "Minutes": 15
+  "Unit": "°C"
+"Alerts":
+  "Minimum": -25
+  "Maximum": 35

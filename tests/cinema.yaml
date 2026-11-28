@@ -1,0 +1,9 @@
+"Premiere":
+  "Title": "Вечернее кино"
+  "Venue":
+    "Name": "Малый зал"
+    "Seats": 80
+"Tickets":
+  "Price": 450
+  "Discount": -100
+"Status": "on"
